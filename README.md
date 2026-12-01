@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-请从本仓库的 [Releases](https://github.com/Thasi75/FDE-Workbench-Releases/releases) 下载 `FDEWorkbench-1.1.0-Setup.exe` 和对应的 SHA256 校验文件。
+请从本仓库的 [Releases](https://github.com/Thasi75/FDE-Workbench-Releases/releases) 下载 `FDEWorkbench-1.1.1-Setup.exe` 和对应的 SHA256 校验文件。
 
 - 支持 Windows 10/11 x64，使用当前用户账户安装。
 - 安装包提供程序运行环境，无需自行安装 Python、Node.js 或 Git。
